@@ -1,0 +1,23 @@
+{
+    "name": "Fanus.Game",
+    "rootNamespace": "Fanus.Game",
+    "references": [
+        "Fanus.Simulation",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.0.0",
+            "define": "FANUS_INPUT_SYSTEM"
+        }
+    ],
+    "noEngineReferences": false
+}
